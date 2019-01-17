@@ -35,3 +35,5 @@ vbox官网用静态网站引擎 [Hugo](https://gohugo.io/) 构建。
     ```
 
     网页会自动更新。
+
+**注意**：使用 `travis-ci` 需要设置好环境变量 `GH_TOKEN` ，`master` 存放网站源码， `ph-pages` 存放网站的 `html` 代码，由 `travis-ci` 自动构建提交到 `ph-pages` 分支。
