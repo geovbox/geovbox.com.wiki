@@ -19,12 +19,19 @@ vbox官网用静态网站引擎 [Hugo](https://gohugo.io/) 构建。
 
 3.  执行 `git pull` 获取网站源码的更新
 4.  终端执行 `hugo server` 然后浏览器打开 `localhost:1313` 即可在本地查看网页效果
-   
+5.  查看修改，加入提交并评论
+    ```
+    git status
+    git add .
+    git commit -m "第一次提交"
+    ```
+    
 5.  将修改后的网页源码推送到 GitHub。
+    
 
     能够推送到 GitHub 的前提是有本repo的写权限。
     ```
-    $ git push
+    git push
     ```
 
     网页会自动更新。
