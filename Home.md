@@ -41,6 +41,12 @@ vbox官网用静态网站引擎 [Hugo](https://gohugo.io/) 构建。
    ```
    git tag -a V1.0 -m "version 1.0 released"
    git push origin V1.0
+   #删除标签
+   git tag -d V1.0
+   git push origin :refs/tags/V1.0
+   #查看标签
+   git tag
    ```
+   [学习更多标签操作](https://blog.csdn.net/lmj19851117/article/details/79670656)
 
 **注意**：使用 `travis-ci` 需要设置好环境变量 `GH_TOKEN` ，`master` 存放网站源码， `ph-pages` 存放网站的 `html` 代码，由 `travis-ci` 自动构建提交到 `ph-pages` 分支。
