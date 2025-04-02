@@ -9,7 +9,7 @@ vbox官网用静态网站引擎 [Hugo](https://gohugo.io/) 构建。
     Ubuntu 用户：
 
         sudo apt-get install hugo
-    推荐[hugov0.50](https://github.com/gohugoio/hugo/releases/tag/v0.50)
+    推荐[hugov0.97.3](https://github.com/gohugoio/hugo/releases/tag/v0.97.3)  Windows版本：[hugo_extended_0.97.3_Windows-64bit.zip](https://github.com/gohugoio/hugo/releases/download/v0.97.3/hugo_extended_0.97.3_Windows-64bit.zip)
 
 2.  下载网站源码
 
